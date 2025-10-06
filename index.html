@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>todo through array</title>
+    <link rel="stylesheet" href="./app.css">
+</head>
+<body>
+    <form onsubmit="loginhandler(); return false">
+        <input type="text" id="input" placeholder="Add a task" required >
+        <button>Add</button>
+        <div>
+            <button id="showtodo" onclick="showtodohandler()">show todo list</button>
+            <button id="Deleteall">Delete all</button>
+            </div>
+         <div>
+            <ul id="todolist">
+            </ul>
+         </div>
+         <div id="deleteitems">
+            <h3>History</h3>
+            <ul id ='deletelist'></ul>
+         </div>
+    </form>
+
+    <script src="./todo.js"></script>
+    
+</body>
+</html>

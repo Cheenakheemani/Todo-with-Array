@@ -1,0 +1,171 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px;
+}
+
+/* Form container */
+form {
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    width: 420px;
+    text-align: center;
+    color: #333;
+}
+
+/* Input field */
+input[type="text"] {
+    width: 70%;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #66a6ff;
+    border-radius: 10px;
+    outline: none;
+    background: #fdfdfd;
+    transition: all 0.3s ease;
+}
+input[type="text"]:focus {
+    border-color: #ff6b81;
+    box-shadow: 0 0 8px rgba(255, 107, 129, 0.5);
+}
+
+/* Buttons general */
+button {
+    padding: 10px 16px;
+    margin: 8px 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Button colors */
+button[type="submit"], #showtodo {
+    background: #4e89ff;
+}
+button[type="submit"]:hover, #showtodo:hover {
+    background: #3a6de0;
+}
+
+#Deleteall {
+    background: #ff6b81;
+}
+#Deleteall:hover {
+    background: #e45c70;
+}
+
+/* Todo List styling */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+    max-height: 200px;       
+    overflow-y: auto;
+}
+
+/* Custom Scrollbar */
+ul::-webkit-scrollbar {
+    width: 8px;
+}
+ul::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+ul::-webkit-scrollbar-thumb {
+    background: #66a6ff;
+    border-radius: 10px;
+}
+ul::-webkit-scrollbar-thumb:hover {
+    background: #558de8;
+}
+
+/* List items */
+ul li {
+    background: rgba(255, 255, 255, 0.8);
+    margin: 8px 0;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+/* Edit & Delete buttons inside list */
+li button {
+    margin-left: 8px;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.Edit {
+    background: #ffa502;
+}
+.Edit:hover {
+    background: #e69500;
+}
+
+.Delete {
+    background: #ff4757;
+}
+.Delete:hover {
+    background: #d93c4b;
+}
+
+/* History section */
+h3 {
+    margin-top: 25px;
+    font-size: 18px;
+    color: #222;
+    text-align: left;
+}
+
+#deletelist {
+    margin-top: 10px;
+    max-height: 150px;       /* 🎯 Scroll area for deleted items */
+    overflow-y: auto;
+}
+
+/* Custom scrollbar for history too */
+#deletelist::-webkit-scrollbar {
+    width: 8px;
+}
+#deletelist::-webkit-scrollbar-thumb {
+    background: #ffb84d;
+    border-radius: 10px;
+}
+#deletelist::-webkit-scrollbar-thumb:hover {
+    background: #ff9900;
+}
+
+#deletelist li {
+    background: #fff8e1;
+    color: #856404;
+    border: 1px solid #ffeaa7;
+    margin: 6px 0;
+    padding: 10px;
+    border-radius: 10px;
+}
